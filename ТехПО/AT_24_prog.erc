@@ -1,0 +1,1386 @@
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+D:\AT24\LibMicroSch\AT_24_prog.erc:
+
+ERC Report Options:
+-------------------
+
+Single Node Nets:   On
+No Node Nets:       On
+Electrical Rules:        On
+Unconnected Pins:        On
+Unconnected Wires:       On
+Bus/Net Rules:           On
+Component Rules:         On
+Net Connectivity Rules:  On
+Hierarchy Rules:         On
+
+ERC Errors:
+-----------
+
+
+SINGLE NODE NETS:
+
+Error 1 -- Net NET00439 is a single node net
+Error 2 -- Net NET00421 is a single node net
+Error 3 -- Net INDEXFAIL is a single node net
+Error 4 -- Net IMAX_ALARM is a single node net
+Error 5 -- Net NET00324 is a single node net
+Error 6 -- Net TYPEJRN is a single node net
+Error 7 -- Net NET00110 is a single node net
+Error 8 -- Net NET00299 is a single node net
+Error 9 -- Net NET00300 is a single node net
+Error 10 -- Net QNTJRN is a single node net
+Error 11 -- Net PWM_ON is a single node net
+Error 12 -- Net NET00112 is a single node net
+Error 13 -- Net NET00325 is a single node net
+Error 14 -- Net NET00326 is a single node net
+Error 15 -- Net NET00327 is a single node net
+Error 16 -- Net NET00328 is a single node net
+Error 17 -- Net INDWARN is a single node net
+Error 18 -- Net QNTWARN is a single node net
+Error 19 -- Net NET00302 is a single node net
+Error 20 -- Net NET00081 is a single node net
+Error 21 -- Net NET00333 is a single node net
+Error 22 -- Net NET00113 is a single node net
+Error 23 -- Net AUTOTUNE is a single node net
+Error 24 -- Net NET00278 is a single node net
+Error 25 -- Net MOT_GEN is a single node net
+Error 26 -- Net STOP_SLEEP_NOT is a single node net
+Error 27 -- Net NET00195 is a single node net
+Error 28 -- Net STATE_GT is a single node net
+Error 29 -- Net AIN3 is a single node net
+Error 30 -- Net CH_REF_CALEND is a single node net
+Error 31 -- Net AIN4 is a single node net
+Error 32 -- Net AIN5 is a single node net
+Error 33 -- Net NET00234 is a single node net
+Error 34 -- Net NET00140 is a single node net
+Error 35 -- Net UST_F_ZADANYE_SIGN is a single node net
+Error 36 -- Net NET00262 is a single node net
+Error 37 -- Net CH_REF_DIN is a single node net
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    1
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 38 -- Net KALENDAR_F_REF is a single node net
+Error 39 -- Net F_REF_SELECT_ABS is a single node net
+Error 40 -- Net CH_REF_AIN_A is a single node net
+Error 41 -- Net CHANAL_REF_AUTO is a single node net
+Error 42 -- Net CH_REF_AIN_B is a single node net
+Error 43 -- Net MB_COIL_14 is a single node net
+Error 44 -- Net MB_COIL_12 is a single node net
+Error 45 -- Net MB_COIL_13 is a single node net
+Error 46 -- Net MB_COIL_15 is a single node net
+Error 47 -- Net NET00263 is a single node net
+Error 48 -- Net NET00264 is a single node net
+Error 49 -- Net NET00265 is a single node net
+Error 50 -- Net NET00266 is a single node net
+Error 51 -- Net NET00268 is a single node net
+Error 52 -- Net NET00313 is a single node net
+Error 53 -- Net NET00321 is a single node net
+Error 54 -- Net NET00323 is a single node net
+Error 55 -- Net NET00339 is a single node net
+Error 56 -- Net NET00392 is a single node net
+Error 57 -- Net NET00406 is a single node net
+Error 58 -- Net NET00412 is a single node net
+Error 59 -- Net NET00413 is a single node net
+Error 60 -- Net NET00416 is a single node net
+Error 61 -- Net NET00419 is a single node net
+Error 62 -- Net NET00428 is a single node net
+Error 63 -- Net NET00478 is a single node net
+Error 64 -- Net NET00494 is a single node net
+Error 65 -- Net NET00499 is a single node net
+Error 66 -- Net NET00501 is a single node net
+Error 67 -- Net NET00503 is a single node net
+Error 68 -- Net NET00505 is a single node net
+Error 69 -- Net NET00506 is a single node net
+Error 70 -- Net NET00507 is a single node net
+Error 71 -- Net NET00509 is a single node net
+Error 72 -- Net NET00512 is a single node net
+Error 73 -- Net NET00513 is a single node net
+Error 74 -- Net NET00514 is a single node net
+Error 75 -- Net PICK_UP_BIT_NOT is a single node net
+Error 76 -- Net NET00073 is a single node net
+Error 77 -- Net PR_UP is a single node net
+Error 78 -- Net UST_BASE is a single node net
+Error 79 -- Net NET00619 is a single node net
+Error 80 -- Net NET00597 is a single node net
+Error 81 -- Net NET00598 is a single node net
+Error 82 -- Net NET00599 is a single node net
+Error 83 -- Net NET00651 is a single node net
+Error 84 -- Net NET00615 is a single node net
+Error 85 -- Net NET00616 is a single node net
+Error 86 -- Net NET00620 is a single node net
+Error 87 -- Net NET00621 is a single node net
+Error 88 -- Net NET00643 is a single node net
+Error 89 -- Net NET00644 is a single node net
+Error 90 -- Net NET00645 is a single node net
+Error 91 -- Net NET00646 is a single node net
+Error 92 -- Net NET00647 is a single node net
+Error 93 -- Net NET00648 is a single node net
+Error 94 -- Net NET00649 is a single node net
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    2
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 95 -- Net NET00650 is a single node net
+Error 96 -- Net UST_F_REF_LP is a single node net
+Error 97 -- Net BYPASS_INPROGRESS_BIT is a single node net
+Error 98 -- Net UNDERLOAD_ALARM is a single node net
+Error 99 -- Net NET00710 is a single node net
+Error 100 -- Net NET00712 is a single node net
+Error 101 -- Net NET00713 is a single node net
+Error 102 -- Net NET00719 is a single node net
+Error 103 -- Net NET00720 is a single node net
+Error 104 -- Net NET00721 is a single node net
+Error 105 -- Net NET00722 is a single node net
+Error 106 -- Net NET00723 is a single node net
+Error 107 -- Net NET00724 is a single node net
+Error 108 -- Net NET00725 is a single node net
+Error 109 -- Net NET00726 is a single node net
+Error 110 -- Net NET00727 is a single node net
+Error 111 -- Net NET00728 is a single node net
+Error 112 -- Net NET00729 is a single node net
+Error 113 -- Net NET00730 is a single node net
+Error 114 -- Net NET00731 is a single node net
+Error 115 -- Net NET00732 is a single node net
+Error 116 -- Net NET00733 is a single node net
+Error 117 -- Net FPUSK_DELAY is a single node net
+Error 118 -- Net NET00206 is a single node net
+Error 119 -- Net NET00742 is a single node net
+Error 120 -- Net NET00743 is a single node net
+Error 121 -- Net NET00745 is a single node net
+Error 122 -- Net AIN_B_OUT_A is a single node net
+Error 123 -- Net ERR_PID_AOUT is a single node net
+Error 124 -- Net PID_GT_UP_AOUT is a single node net
+Error 125 -- Net PID_GT_DOWN_AOUT is a single node net
+
+0 warning(s) detected.
+125 error(s) detected.
+
+NO NODE NETS:
+
+
+0 warning(s) detected.
+0 error(s) detected.
+
+ELECTRICAL RULES:
+
+Error 126 -- Output pin on sheet:Curr, UF at mm (580.000,232.500) connected to 
+output pin
+Error 127 -- Output pin on sheet:Menu at mm (607.580,105.000) connected to outp
+ut pin
+Error 128 -- Output pin on sheet:Menu at mm (607.580,115.000) connected to outp
+ut pin
+Error 129 -- Output pin on sheet:Menu at mm (607.580, 70.000) connected to outp
+ut pin
+Error 130 -- Output pin on sheet:Menu at mm (607.580, 75.000) connected to outp
+ut pin
+Error 131 -- Output pin on sheet:Menu at mm (607.580, 85.000) connected to outp
+ut pin
+Error 132 -- Output pin on sheet:Menu at mm (607.580, 90.000) connected to outp
+ut pin
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    3
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 133 -- Output pin on sheet:Menu at mm (607.580,110.000) connected to outp
+ut pin
+Error 134 -- Output pin on sheet:Menu at mm (607.580, 95.000) connected to outp
+ut pin
+Error 135 -- Output pin on sheet:Menu at mm (607.580, 80.000) connected to outp
+ut pin
+Error 136 -- Output pin on sheet:Din, chanel at mm (382.500,402.500) connected 
+to output pin
+Error 137 -- Output pin on sheet:Menu at mm (542.580, 67.500) connected to outp
+ut pin
+Error 138 -- Output pin on sheet:Menu at mm (542.580, 77.500) connected to outp
+ut pin
+Error 139 -- Output pin on sheet:Menu at mm (542.580, 82.500) connected to outp
+ut pin
+Error 140 -- Output pin on sheet:Menu at mm (542.580, 87.500) connected to outp
+ut pin
+Error 141 -- Output pin on sheet:Menu at mm (542.580, 72.500) connected to outp
+ut pin
+Error 142 -- Output pin on sheet:Menu at mm (542.580, 57.500) connected to outp
+ut pin
+Error 143 -- Output pin on sheet:Menu at mm (485.080, 67.500) connected to outp
+ut pin
+Error 144 -- Output pin on sheet:Menu at mm (485.080, 77.500) connected to outp
+ut pin
+Error 145 -- Output pin on sheet:Menu at mm (485.080, 52.500) connected to outp
+ut pin
+Error 146 -- Output pin on sheet:Menu at mm (485.080, 72.500) connected to outp
+ut pin
+Error 147 -- Output pin on sheet:Menu at mm (485.080, 57.500) connected to outp
+ut pin
+Error 148 -- Output pin on sheet:Menu at mm (260.080, 75.000) connected to outp
+ut pin
+Error 149 -- Output pin on sheet:Menu at mm (260.080, 85.000) connected to outp
+ut pin
+Error 150 -- Output pin on sheet:Menu at mm (260.080, 90.000) connected to outp
+ut pin
+Error 151 -- Output pin on sheet:Menu at mm (260.080, 95.000) connected to outp
+ut pin
+Error 152 -- Output pin on sheet:Menu at mm (260.080, 80.000) connected to outp
+ut pin
+Error 153 -- Output pin on sheet:Menu at mm (192.580,115.000) connected to outp
+ut pin
+Error 154 -- Output pin on sheet:Menu at mm (192.580,110.000) connected to outp
+ut pin
+Error 155 -- Output pin on sheet:Menu at mm (130.080,107.500) connected to outp
+ut pin
+Error 156 -- Output pin on sheet:Menu at mm (130.080,112.500) connected to outp
+ut pin
+Error 157 -- Output pin on sheet:Menu at mm (130.080,117.500) connected to outp
+ut pin
+Error 158 -- Output pin on sheet:PUSK at mm (200.000,337.500) connected to outp
+ut pin
+Error 159 -- Output pin on sheet:Cascade, Aout at mm (542.500,317.500) connecte
+d to output pin
+Error 160 -- Output pin on sheet:PUSK at mm (325.000,282.500) connected to outp
+ut pin
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    4
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 161 -- Output pin on sheet:Curr, UF at mm (580.000,165.000) connected to 
+output pin
+Error 162 -- Output pin on sheet:Cascade, Aout at mm (280.000,390.000) connecte
+d to output pin
+Error 163 -- Output pin on sheet:Menu at mm (485.080, 42.500) connected to outp
+ut pin
+Error 164 -- Output pin on sheet:Ain, PID at mm (595.000,265.000) connected to 
+output pin
+Error 165 -- Output pin on sheet:DRV at mm (697.500,245.000) connected to outpu
+t pin
+Error 166 -- Output pin on sheet:Curr, UF at mm (762.500,107.500) connected to 
+output pin
+Error 167 -- Output pin on sheet:Ext_brk, evak at mm (352.500,467.500) connecte
+d to output pin
+Error 168 -- Output pin on sheet:Ext_brk, evak at mm (352.500,447.500) connecte
+d to output pin
+Error 169 -- Output pin on sheet:Ext_brk, evak at mm (352.500,442.500) connecte
+d to output pin
+Error 170 -- Output pin on sheet:MakrosMaster at mm (307.500,482.500) connected
+ to output pin
+Error 171 -- Output pin on sheet:Din, chanel at mm (170.000,465.000) connected 
+to output pin
+Error 172 -- Output pin on sheet:Ain, PID at mm (235.000,165.000) connected to 
+output pin
+Error 173 -- Output pin on sheet:Ain, PID at mm (235.000,160.000) connected to 
+output pin
+Error 174 -- Output pin on sheet:Ain, PID at mm (235.000,155.000) connected to 
+output pin
+Error 175 -- Output pin on sheet:MakrosMaster at mm (307.500,477.500) connected
+ to output pin
+Error 176 -- Output pin on sheet:Din, chanel at mm (170.000,460.000) connected 
+to output pin
+Error 177 -- Output pin on sheet:Din, chanel at mm (192.500,265.000) connected 
+to output pin
+Error 178 -- Output pin on sheet:Din, chanel at mm (192.500,260.000) connected 
+to output pin
+Error 179 -- Output pin on sheet:Ain, PID at mm (235.000,150.000) connected to 
+output pin
+Error 180 -- Output pin on sheet:Din, chanel at mm (237.500,460.000) connected 
+to output pin
+Error 181 -- Output pin on sheet:Ain, PID at mm (572.500,205.000) connected to 
+output pin
+Error 182 -- Output pin on sheet:Curr, UF at mm (762.500,102.500) connected to 
+output pin
+Error 183 -- Output pin on sheet:Curr, UF at mm (762.500,112.500) connected to 
+output pin
+Error 184 -- Output pin on sheet:GT, DC, FFB, JRN at mm (272.500,450.000) conne
+cted to output pin
+Error 185 -- Output pin on sheet:Ain, PID at mm (742.500,192.500) connected to 
+output pin
+Error 186 -- Output pin on sheet:Ain, PID at mm (742.500,187.500) connected to 
+output pin
+Error 187 -- Output pin on sheet:Menu at mm (242.580,177.500) connected to outp
+ut pin
+Error 188 -- Output pin on sheet:Menu at mm (257.580,142.500) connected to outp
+ut pin
+Error 189 -- Output pin on sheet:Menu at mm (192.580,162.500) connected to outp
+ut pin
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    5
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 190 -- Output pin on sheet:Menu at mm (192.580,177.500) connected to outp
+ut pin
+Error 191 -- Output pin on sheet:Menu at mm (192.580,182.500) connected to outp
+ut pin
+Error 192 -- Output pin on sheet:Menu at mm (490.080,100.000) connected to outp
+ut pin
+Error 193 -- Output pin on sheet:Menu at mm (490.080,105.000) connected to outp
+ut pin
+Error 194 -- Output pin on sheet:Menu at mm (490.080,120.000) connected to outp
+ut pin
+Error 195 -- Output pin on sheet:Menu at mm (490.080,125.000) connected to outp
+ut pin
+Error 196 -- Output pin on sheet:Menu at mm (490.080,110.000) connected to outp
+ut pin
+Error 197 -- Output pin on sheet:Menu at mm (490.080, 95.000) connected to outp
+ut pin
+Error 198 -- Output pin on sheet:Menu at mm (427.580,120.000) connected to outp
+ut pin
+Error 199 -- Output pin on sheet:Menu at mm (427.580,125.000) connected to outp
+ut pin
+Error 200 -- Output pin on sheet:Menu at mm (317.580,105.000) connected to outp
+ut pin
+Error 201 -- Output pin on sheet:Menu at mm (317.580, 70.000) connected to outp
+ut pin
+Error 202 -- Output pin on sheet:Menu at mm (317.580, 75.000) connected to outp
+ut pin
+Error 203 -- Output pin on sheet:Menu at mm (317.580, 85.000) connected to outp
+ut pin
+Error 204 -- Output pin on sheet:Menu at mm (317.580, 90.000) connected to outp
+ut pin
+Error 205 -- Output pin on sheet:Menu at mm (317.580, 40.000) connected to outp
+ut pin
+Error 206 -- Output pin on sheet:Menu at mm (317.580, 45.000) connected to outp
+ut pin
+Error 207 -- Output pin on sheet:Menu at mm (317.580, 55.000) connected to outp
+ut pin
+Error 208 -- Output pin on sheet:Menu at mm (317.580, 60.000) connected to outp
+ut pin
+Error 209 -- Output pin on sheet:Menu at mm (317.580, 95.000) connected to outp
+ut pin
+Error 210 -- Output pin on sheet:Menu at mm (317.580, 80.000) connected to outp
+ut pin
+Error 211 -- Output pin on sheet:Menu at mm (317.580, 65.000) connected to outp
+ut pin
+Error 212 -- Output pin on sheet:Menu at mm (317.580, 50.000) connected to outp
+ut pin
+Error 213 -- Output pin on sheet:Menu at mm (317.580, 35.000) connected to outp
+ut pin
+Error 214 -- Output pin on sheet:Cascade, Aout at mm (450.000,320.000) connecte
+d to output pin
+Error 215 -- Output pin on sheet:MakrosMaster at mm (307.500,502.500) connected
+ to output pin
+Error 216 -- Output pin on sheet:Din, chanel at mm (170.000,485.000) connected 
+to output pin
+Error 217 -- Output pin on sheet:Din, chanel at mm (170.000,470.000) connected 
+to output pin
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    6
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 218 -- Output pin on sheet:MakrosMaster at mm (307.500,467.500) connected
+ to output pin
+Error 219 -- Output pin on sheet:Din, chanel at mm (170.000,450.000) connected 
+to output pin
+Error 220 -- Output pin on sheet:MakrosMaster at mm (307.500,472.500) connected
+ to output pin
+Error 221 -- Output pin on sheet:Din, chanel at mm (170.000,455.000) connected 
+to output pin
+Error 222 -- Output pin on sheet:MakrosMaster at mm (307.500,497.500) connected
+ to output pin
+Error 223 -- Output pin on sheet:Din, chanel at mm (170.000,480.000) connected 
+to output pin
+Error 224 -- Output pin on sheet:MakrosMaster at mm (307.500,507.500) connected
+ to output pin
+Error 225 -- Output pin on sheet:Din, chanel at mm (635.000,475.000) connected 
+to output pin
+Error 226 -- Output pin on sheet:Din, chanel at mm (170.000,475.000) connected 
+to output pin
+Error 227 -- Output pin on sheet:MakrosMaster at mm (307.500,252.500) connected
+ to output pin
+Error 228 -- Output pin on sheet:Din, chanel at mm (382.500,422.500) connected 
+to output pin
+Error 229 -- Output pin on sheet:MakrosMaster at mm (307.500,267.500) connected
+ to output pin
+Error 230 -- Output pin on sheet:Din, chanel at mm (382.500,437.500) connected 
+to output pin
+Error 231 -- Output pin on sheet:Din, chanel at mm (435.000, 82.500) connected 
+to output pin
+Error 232 -- Output pin on sheet:MakrosMaster at mm (307.500,307.500) connected
+ to output pin
+Error 233 -- Output pin on sheet:Din, chanel at mm (192.500,270.000) connected 
+to output pin
+Error 234 -- Output pin on sheet:GT, DC, FFB, JRN at mm (570.000,492.500) conne
+cted to output pin
+Error 235 -- Output pin on sheet:MakrosMaster at mm (307.500,262.500) connected
+ to output pin
+Error 236 -- Output pin on sheet:Din, chanel at mm (382.500,432.500) connected 
+to output pin
+Error 237 -- Output pin on sheet:MakrosMaster at mm (307.500,257.500) connected
+ to output pin
+Error 238 -- Output pin on sheet:Din, chanel at mm (382.500,427.500) connected 
+to output pin
+Error 239 -- Output pin on sheet:MakrosMaster at mm (307.500,352.500) connected
+ to output pin
+Error 240 -- Output pin on sheet:Din, chanel at mm (645.000,387.500) connected 
+to output pin
+Error 241 -- Output pin on sheet:GT, DC, FFB, JRN at mm (117.500,517.500) conne
+cted to output pin
+Error 242 -- Output pin on sheet:GT, DC, FFB, JRN at mm (117.500,512.500) conne
+cted to output pin
+Error 243 -- Output pin on sheet:MakrosMaster at mm (307.500,302.500) connected
+ to output pin
+Error 244 -- Output pin on sheet:Din, chanel at mm (192.500,205.000) connected 
+to output pin
+Error 245 -- Output pin on sheet:Din, chanel at mm (757.500,145.000) connected 
+to output pin
+Error 246 -- Output pin on sheet:Din, chanel at mm (687.500,112.500) connected 
+to output pin
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    7
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 247 -- Output pin on sheet:Ext_brk, evak at mm (352.500,472.500) connecte
+d to output pin
+Error 248 -- Output pin on sheet:GT, DC, FFB, JRN at mm (272.500,435.000) conne
+cted to output pin
+Error 249 -- Output pin on sheet:GT, DC, FFB, JRN at mm (570.000,472.500) conne
+cted to output pin
+Error 250 -- Output pin on sheet:Din, chanel at mm (687.500,147.500) connected 
+to output pin
+Error 251 -- Output pin on sheet:Ain, PID at mm (360.000,397.500) connected to 
+output pin
+Error 252 -- Output pin on sheet:Ain, PID at mm (360.000,360.000) connected to 
+output pin
+Error 253 -- Output pin on sheet:Ain, PID at mm (360.000,322.500) connected to 
+output pin
+Error 254 -- Output pin on sheet:Ain, PID at mm (742.500,197.500) connected to 
+output pin
+Warning 1 -- Net TXT_KANAL_UPRAVL has no input pins
+Warning 2 -- Net TXT_KANAL_UPRAVL has no output pins
+Warning 3 -- Net TXT_RESET has no input pins
+Warning 4 -- Net TXT_RESET has no output pins
+Warning 5 -- Net TXT_TIP_SLEEP has no input pins
+Warning 6 -- Net TXT_TIP_SLEEP has no output pins
+Warning 7 -- Net TXT_DIN_2 has no input pins
+Warning 8 -- Net TXT_DIN_2 has no output pins
+Warning 9 -- Net TXT_OFF_ON has no input pins
+Warning 10 -- Net TXT_OFF_ON has no output pins
+Warning 11 -- Net TXT_TIP_PEREGRUZ has no input pins
+Warning 12 -- Net TXT_TIP_PEREGRUZ has no output pins
+Warning 13 -- Net NET00370 has no input pins
+Warning 14 -- Net NET00439 has no input pins
+Warning 15 -- Net NET00407 has no input pins
+Warning 16 -- Net NET00411 has no input pins
+Warning 17 -- Net NET00417 has no input pins
+Warning 18 -- Net NET00418 has no input pins
+Warning 19 -- Net NET00420 has no input pins
+Warning 20 -- Net NET00421 has no input pins
+Warning 21 -- Net TXT_VPER_NAZAD has no input pins
+Warning 22 -- Net TXT_VPER_NAZAD has no output pins
+Warning 23 -- Net TXT_RAZRESH_PICKUP has no input pins
+Warning 24 -- Net TXT_RAZRESH_PICKUP has no output pins
+Warning 25 -- Net INDEXFAIL has no input pins
+Warning 26 -- Net IMAX_ALARM has no input pins
+Warning 27 -- Net TXT_ED_IZM has no input pins
+Warning 28 -- Net TXT_ED_IZM has no output pins
+Warning 29 -- Net NET00324 has no input pins
+Warning 30 -- Net TYPEJRN has no input pins
+Warning 31 -- Net NET00110 has no input pins
+Warning 32 -- Net NET00299 has no input pins
+Warning 33 -- Net NET00300 has no input pins
+Warning 34 -- Net TXT_FORMA_ZADAN_AIN has no input pins
+Warning 35 -- Net TXT_FORMA_ZADAN_AIN has no output pins
+Warning 36 -- Net QNTJRN has no input pins
+Warning 37 -- Net PWM_ON has no input pins
+Warning 38 -- Net NET00112 has no input pins
+Warning 39 -- Net NET00325 has no input pins
+Warning 40 -- Net NET00326 has no input pins
+Warning 41 -- Net NET00327 has no input pins
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    8
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 42 -- Net NET00328 has no input pins
+Warning 43 -- Net INDWARN has no input pins
+Warning 44 -- Net QNTWARN has no input pins
+Warning 45 -- Net NET00302 has no input pins
+Warning 46 -- Net TXT_MATERIAL has no input pins
+Warning 47 -- Net TXT_MATERIAL has no output pins
+Warning 48 -- Net NET00081 has no input pins
+Warning 49 -- Net NET00333 has no input pins
+Warning 50 -- Net NET00113 has no input pins
+Warning 51 -- Net TXT_PRYM_OBR has no input pins
+Warning 52 -- Net TXT_PRYM_OBR has no output pins
+Warning 53 -- Net NET00434 has no input pins
+Warning 54 -- Net NET00559 has no input pins
+Warning 55 -- Net NET00559 has no output pins
+Warning 56 -- Net AUTOTUNE has no output pins
+Warning 57 -- Net NET00278 has no input pins
+Warning 58 -- Net MOT_GEN has no input pins
+Warning 59 -- Net NET00569 has no input pins
+Warning 60 -- Net NET00569 has no output pins
+Warning 61 -- Net TXT_TIP_TORMOZH has no input pins
+Warning 62 -- Net TXT_TIP_TORMOZH has no output pins
+Warning 63 -- Net STOP_SLEEP_NOT has no input pins
+Warning 64 -- Net NET00583 has no input pins
+Warning 65 -- Net NET00583 has no output pins
+Warning 66 -- Net NET00195 has no input pins
+Warning 67 -- Net NET00111 has no input pins
+Warning 68 -- Net TXT_NABOR_UST has no input pins
+Warning 69 -- Net TXT_NABOR_UST has no output pins
+Warning 70 -- Net TXT_TIP_PRIVODA has no input pins
+Warning 71 -- Net TXT_TIP_PRIVODA has no output pins
+Warning 72 -- Net NET00139 has no input pins
+Warning 73 -- Net TXT_TIP_GENER_TEMPA has no input pins
+Warning 74 -- Net TXT_TIP_GENER_TEMPA has no output pins
+Warning 75 -- Net TXT_UPRAVL_ME_WR has no input pins
+Warning 76 -- Net TXT_UPRAVL_ME_WR has no output pins
+Warning 77 -- Net TXT_REZH_ZADAN has no input pins
+Warning 78 -- Net TXT_REZH_ZADAN has no output pins
+Warning 79 -- Net TXT_REZH_RABOTI has no input pins
+Warning 80 -- Net TXT_REZH_RABOTI has no output pins
+Warning 81 -- Net STATE_GT has no input pins
+Warning 82 -- Net AIN3 has no input pins
+Warning 83 -- Net CH_REF_CALEND has no input pins
+Warning 84 -- Net TXT_OFF_ON_APV has no input pins
+Warning 85 -- Net TXT_OFF_ON_APV has no output pins
+Warning 86 -- Net AIN4 has no input pins
+Warning 87 -- Net AIN5 has no input pins
+Warning 88 -- Net NET00234 has no input pins
+Warning 89 -- Net DIN_EP2 has no input pins
+Warning 90 -- Net TXT_NUMB_UF has no input pins
+Warning 91 -- Net TXT_NUMB_UF has no output pins
+Warning 92 -- Net NET00144 has no input pins
+Warning 93 -- Net NET00146 has no input pins
+Warning 94 -- Net NET00033 has no input pins
+Warning 95 -- Net NET00033 has no output pins
+Warning 96 -- Net NET00140 has no input pins
+Warning 97 -- Net UST_F_ZADANYE_SIGN has no output pins
+Warning 98 -- Net TXT_SEL_CH_REF has no input pins
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page    9
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 99 -- Net TXT_SEL_CH_REF has no output pins
+Warning 100 -- Net NET00262 has no input pins
+Warning 101 -- Net CH_REF_DIN has no input pins
+Warning 102 -- Net TXT_SENS_TYPE has no input pins
+Warning 103 -- Net TXT_SENS_TYPE has no output pins
+Warning 104 -- Net TXT_CALIBR has no input pins
+Warning 105 -- Net TXT_CALIBR has no output pins
+Warning 106 -- Net KALENDAR_F_REF has no input pins
+Warning 107 -- Net NET00245 has no input pins
+Warning 108 -- Net NET00245 has no output pins
+Warning 109 -- Net TXT_STEPEN has no input pins
+Warning 110 -- Net TXT_STEPEN has no output pins
+Warning 111 -- Net F_REF_SELECT_ABS has no input pins
+Warning 112 -- Net CH_REF_AIN_A has no input pins
+Warning 113 -- Net TXT_FORMA_ZADAN_BIN has no input pins
+Warning 114 -- Net TXT_FORMA_ZADAN_BIN has no output pins
+Warning 115 -- Net TXT_BUDN_VIHODN has no input pins
+Warning 116 -- Net TXT_BUDN_VIHODN has no output pins
+Warning 117 -- Net WIRRRRRRR has no output pins
+Warning 118 -- Net TXT_SEL_CH_CONTR has no input pins
+Warning 119 -- Net TXT_SEL_CH_CONTR has no output pins
+Warning 120 -- Net NET00275 has no input pins
+Warning 121 -- Net NET00275 has no output pins
+Warning 122 -- Net TXT_DIN_1 has no input pins
+Warning 123 -- Net TXT_DIN_1 has no output pins
+Warning 124 -- Net SIGN_DIN has no output pins
+Warning 125 -- Net DIN_EN_PUSK_NOT has no output pins
+Warning 126 -- Net TXT_FAZIROVKA has no input pins
+Warning 127 -- Net TXT_FAZIROVKA has no output pins
+Warning 128 -- Net CHANAL_REF_AUTO has no output pins
+Warning 129 -- Net TXT_NET_SPEED has no input pins
+Warning 130 -- Net TXT_NET_SPEED has no output pins
+Warning 131 -- Net TXT_TIMESCALE has no input pins
+Warning 132 -- Net TXT_TIMESCALE has no output pins
+Warning 133 -- Net TXT_TYPEHAR has no input pins
+Warning 134 -- Net TXT_TYPEHAR has no output pins
+Warning 135 -- Net TXT_SEL_REF_PID has no input pins
+Warning 136 -- Net TXT_SEL_REF_PID has no output pins
+Warning 137 -- Net TXT_SEL_OS_PID has no input pins
+Warning 138 -- Net TXT_SEL_OS_PID has no output pins
+Warning 139 -- Net CH_REF_AIN_B has no input pins
+Warning 140 -- Net TXT_PROVER_FAZA has no input pins
+Warning 141 -- Net TXT_PROVER_FAZA has no output pins
+Warning 142 -- Net TXT_WAITE_NORM has no input pins
+Warning 143 -- Net TXT_WAITE_NORM has no output pins
+Warning 144 -- Net TXT_NAZNACH_AIN has no input pins
+Warning 145 -- Net TXT_NAZNACH_AIN has no output pins
+Warning 146 -- Net TXT_TYPEJRN has no input pins
+Warning 147 -- Net TXT_TYPEJRN has no output pins
+Warning 148 -- Net MB_COIL_14 has no input pins
+Warning 149 -- Net MB_COIL_12 has no input pins
+Warning 150 -- Net MB_COIL_13 has no input pins
+Warning 151 -- Net MB_COIL_15 has no input pins
+Warning 152 -- Net TXT_ENCO has no input pins
+Warning 153 -- Net TXT_ENCO has no output pins
+Warning 154 -- Net NET00315 has no input pins
+Warning 155 -- Net NET00365 has no input pins
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   10
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 156 -- Net NET00365 has no output pins
+Warning 157 -- Net NET00318 has no input pins
+Warning 158 -- Net NET00399 has no input pins
+Warning 159 -- Net NET00320 has no input pins
+Warning 160 -- Net NET00402 has no input pins
+Warning 161 -- Net TXT_KANAL_ZADAN has no input pins
+Warning 162 -- Net TXT_KANAL_ZADAN has no output pins
+Warning 163 -- Net NET00404 has no input pins
+Warning 164 -- Net NET00405 has no input pins
+Warning 165 -- Net NET00263 has no input pins
+Warning 166 -- Net NET00264 has no input pins
+Warning 167 -- Net NET00265 has no input pins
+Warning 168 -- Net NET00266 has no input pins
+Warning 169 -- Net NET00268 has no input pins
+Warning 170 -- Net NET00313 has no input pins
+Warning 171 -- Net NET00321 has no input pins
+Warning 172 -- Net NET00323 has no input pins
+Warning 173 -- Net NET00339 has no input pins
+Warning 174 -- Net NET00392 has no input pins
+Warning 175 -- Net NET00406 has no input pins
+Warning 176 -- Net NET00412 has no input pins
+Warning 177 -- Net NET00413 has no input pins
+Warning 178 -- Net NET00416 has no input pins
+Warning 179 -- Net NET00419 has no input pins
+Warning 180 -- Net NET00428 has no input pins
+Warning 181 -- Net NET00478 has no input pins
+Warning 182 -- Net NET00494 has no input pins
+Warning 183 -- Net NET00499 has no input pins
+Warning 184 -- Net TXT_ERR has no input pins
+Warning 185 -- Net TXT_ERR has no output pins
+Warning 186 -- Net TXT_ED_IZM_F has no input pins
+Warning 187 -- Net TXT_ED_IZM_F has no output pins
+Warning 188 -- Net NET00501 has no input pins
+Warning 189 -- Net NET00503 has no input pins
+Warning 190 -- Net NET00505 has no input pins
+Warning 191 -- Net NET00506 has no input pins
+Warning 192 -- Net TXT_DIN_DRYING has no input pins
+Warning 193 -- Net TXT_DIN_DRYING has no output pins
+Warning 194 -- Net TXT_ENABLE_CASCADE has no input pins
+Warning 195 -- Net TXT_ENABLE_CASCADE has no output pins
+Warning 196 -- Net TXT_STAT_MOT has no input pins
+Warning 197 -- Net TXT_STAT_MOT has no output pins
+Warning 198 -- Net NET00507 has no input pins
+Warning 199 -- Net NET00509 has no input pins
+Warning 200 -- Net NET00512 has no input pins
+Warning 201 -- Net TXT_STEPEN_VREMEN has no input pins
+Warning 202 -- Net TXT_STEPEN_VREMEN has no output pins
+Warning 203 -- Net NET00513 has no input pins
+Warning 204 -- Net NET00514 has no input pins
+Warning 205 -- Net TXT_AOUT has no input pins
+Warning 206 -- Net TXT_AOUT has no output pins
+Warning 207 -- Net PICK_UP_BIT_NOT has no input pins
+Warning 208 -- Net TXT_SBROS has no input pins
+Warning 209 -- Net TXT_SBROS has no output pins
+Warning 210 -- Net NET00516 has no input pins
+Warning 211 -- Net NET00516 has no output pins
+Warning 212 -- Net NET00073 has no input pins
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   11
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 213 -- Net TXT_POLARITY has no input pins
+Warning 214 -- Net TXT_POLARITY has no output pins
+Warning 215 -- Net TXT_TYPE_OF_S has no input pins
+Warning 216 -- Net TXT_TYPE_OF_S has no output pins
+Warning 217 -- Net TEXT_NO_YES has no input pins
+Warning 218 -- Net TEXT_NO_YES has no output pins
+Warning 219 -- Net TXT_EST_NET has no input pins
+Warning 220 -- Net TXT_EST_NET has no output pins
+Warning 221 -- Net PR_UP has no input pins
+Warning 222 -- Net NET00528 has no input pins
+Warning 223 -- Net NET00528 has no output pins
+Warning 224 -- Net NET00022 has no input pins
+Warning 225 -- Net NET00022 has no output pins
+Warning 226 -- Net NET00584 has no input pins
+Warning 227 -- Net NET00584 has no output pins
+Warning 228 -- Net NET00585 has no input pins
+Warning 229 -- Net NET00585 has no output pins
+Warning 230 -- Net UST_BASE has no input pins
+Warning 231 -- Net NET00551 has no input pins
+Warning 232 -- Net NET00551 has no output pins
+Warning 233 -- Net NET00603 has no input pins
+Warning 234 -- Net NET00603 has no output pins
+Warning 235 -- Net NET00617 has no input pins
+Warning 236 -- Net NET00617 has no output pins
+Warning 237 -- Net NET00619 has no input pins
+Warning 238 -- Net TXT_PRIOR_MH_PR has no input pins
+Warning 239 -- Net TXT_PRIOR_MH_PR has no output pins
+Warning 240 -- Net TXT_DIS_EN has no input pins
+Warning 241 -- Net TXT_DIS_EN has no output pins
+Warning 242 -- Net TXT_FILTR has no input pins
+Warning 243 -- Net TXT_FILTR has no output pins
+Warning 244 -- Net SETUP_SLOTS has no input pins
+Warning 245 -- Net SETUP_SLOTS has no output pins
+Warning 246 -- Net STAT_PARAM_SET has no input pins
+Warning 247 -- Net STAT_PARAM_SET has no output pins
+Warning 248 -- Net NET00597 has no input pins
+Warning 249 -- Net STAT_PARAM_MODE has no input pins
+Warning 250 -- Net STAT_PARAM_MODE has no output pins
+Warning 251 -- Net NET00598 has no input pins
+Warning 252 -- Net NET00599 has no input pins
+Warning 253 -- Net NET00651 has no input pins
+Warning 254 -- Net NET00615 has no input pins
+Warning 255 -- Net NET00616 has no input pins
+Warning 256 -- Net NET00620 has no input pins
+Warning 257 -- Net NET00621 has no input pins
+Warning 258 -- Net NET00643 has no input pins
+Warning 259 -- Net NET00644 has no input pins
+Warning 260 -- Net NET00645 has no input pins
+Warning 261 -- Net NET00646 has no input pins
+Warning 262 -- Net NET00647 has no input pins
+Warning 263 -- Net NET00648 has no input pins
+Warning 264 -- Net NET00649 has no input pins
+Warning 265 -- Net NET00650 has no input pins
+Warning 266 -- Net ANS_YN has no input pins
+Warning 267 -- Net ANS_YN has no output pins
+Warning 268 -- Net F_OUT_GT has no output pins
+Warning 269 -- Net UST_F_REF_LP has no input pins
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   12
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 270 -- Net NET00693 has no input pins
+Warning 271 -- Net NET00693 has no output pins
+Warning 272 -- Net BYPASS_INPROGRESS_BIT has no input pins
+Warning 273 -- Net UNDERLOAD_ALARM has no input pins
+Warning 274 -- Net NET00710 has no input pins
+Warning 275 -- Net NET00712 has no input pins
+Warning 276 -- Net NET00713 has no input pins
+Warning 277 -- Net NET00719 has no input pins
+Warning 278 -- Net NET00720 has no input pins
+Warning 279 -- Net NET00721 has no input pins
+Warning 280 -- Net NET00722 has no input pins
+Warning 281 -- Net NET00723 has no input pins
+Warning 282 -- Net NET00724 has no input pins
+Warning 283 -- Net NET00725 has no input pins
+Warning 284 -- Net NET00726 has no input pins
+Warning 285 -- Net NET00727 has no input pins
+Warning 286 -- Net NET00728 has no output pins
+Warning 287 -- Net NET00729 has no output pins
+Warning 288 -- Net NET00730 has no output pins
+Warning 289 -- Net NET00731 has no output pins
+Warning 290 -- Net NET00732 has no output pins
+Warning 291 -- Net NET00733 has no output pins
+Warning 292 -- Net FPUSK_DELAY has no input pins
+Warning 293 -- Net NET00206 has no input pins
+Warning 294 -- Net TXT_TEST_AOUT has no input pins
+Warning 295 -- Net TXT_TEST_AOUT has no output pins
+Warning 296 -- Net NET00683 has no input pins
+Warning 297 -- Net NET00683 has no output pins
+Warning 298 -- Net NET00753 has no input pins
+Warning 299 -- Net NET00753 has no output pins
+Warning 300 -- Net NET00742 has no input pins
+Warning 301 -- Net NET00743 has no input pins
+Warning 302 -- Net TXT_CALIBR_EXT2 has no input pins
+Warning 303 -- Net TXT_CALIBR_EXT2 has no output pins
+Warning 304 -- Net NET00746 has no input pins
+Warning 305 -- Net NET00746 has no output pins
+Warning 306 -- Net TXT_TEST_AOUT_EXT2 has no input pins
+Warning 307 -- Net TXT_TEST_AOUT_EXT2 has no output pins
+Warning 308 -- Net NET00745 has no input pins
+Warning 309 -- Net NET00757 has no input pins
+Warning 310 -- Net NET00757 has no output pins
+Warning 311 -- Net TXT_TYPE_OS has no input pins
+Warning 312 -- Net TXT_TYPE_OS has no output pins
+Warning 313 -- Net AIN_B_OUT_A has no output pins
+Warning 314 -- Net ERR_PID_AOUT has no input pins
+Warning 315 -- Net PID_GT_UP_AOUT has no input pins
+Warning 316 -- Net PID_GT_DOWN_AOUT has no input pins
+Warning 317 -- Net NET00772 has no input pins
+Warning 318 -- Net NET00772 has no output pins
+Warning 319 -- Net TXT_SEL_FB has no input pins
+Warning 320 -- Net TXT_SEL_FB has no output pins
+Warning 321 -- Net TXT_SEL_FB_COMBO has no input pins
+Warning 322 -- Net TXT_SEL_FB_COMBO has no output pins
+Warning 323 -- Net NET00794 has no input pins
+Warning 324 -- Net NET00794 has no output pins
+Warning 325 -- Net NET00799 has no input pins
+Warning 326 -- Net NET00799 has no output pins
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   13
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 327 -- Net NET00800 has no input pins
+Warning 328 -- Net NET00800 has no output pins
+Warning 329 -- Net NET00803 has no input pins
+Warning 330 -- Net NET00803 has no output pins
+
+330 warning(s) detected.
+129 error(s) detected.
+
+UNCONNECTED PINS:
+
+Warning 331 -- Unconnected pin DD180-3 on sheet:Curr, UF at mm (520.000,402.500
+)
+Warning 332 -- Unconnected pin DD193-4 on sheet:Curr, UF at mm (735.000,227.500
+)
+Warning 333 -- Unconnected pin DD193-6 on sheet:Curr, UF at mm (735.000,235.000
+)
+Warning 334 -- Unconnected pin DA145-6 on sheet:Curr, UF at mm (737.500,275.000
+)
+Warning 335 -- Unconnected pin DA145-3 on sheet:Curr, UF at mm (737.500,290.000
+)
+Warning 336 -- Unconnected pin DA9-28 on sheet:Curr, UF at mm (202.500, 60.000)
+
+Warning 337 -- Unconnected pin DA5:1-28 on sheet:DRV at mm (250.000,295.000)
+Warning 338 -- Unconnected pin DA5:1-31 on sheet:DRV at mm (250.000,310.000)
+Warning 339 -- Unconnected pin DA5:1-33 on sheet:DRV at mm (250.000,320.000)
+Warning 340 -- Unconnected pin DA5:1-30 on sheet:DRV at mm (250.000,305.000)
+Warning 341 -- Unconnected pin DA5:1-32 on sheet:DRV at mm (250.000,315.000)
+Warning 342 -- Unconnected pin DA5:1-29 on sheet:DRV at mm (250.000,300.000)
+Warning 343 -- Unconnected pin DA5:1-35 on sheet:DRV at mm (250.000,330.000)
+Warning 344 -- Unconnected pin DA5:1-36 on sheet:DRV at mm (250.000,345.000)
+Warning 345 -- Unconnected pin DA5:2-53 on sheet:DRV at mm (437.500,442.500)
+Warning 346 -- Unconnected pin DA5:2-100 on sheet:DRV at mm (487.500,427.500)
+Warning 347 -- Unconnected pin DA5:4-147 on sheet:DRV at mm (745.000,250.000)
+Warning 348 -- Unconnected pin DA5:4-146 on sheet:DRV at mm (745.000,245.000)
+Warning 349 -- Unconnected pin DA44-3 on sheet:Din, chanel at mm (185.000,142.5
+00)
+Warning 350 -- Unconnected pin DD13-3 on sheet:Din, chanel at mm (217.500,142.5
+00)
+Warning 351 -- Unconnected pin DD120-35 on sheet:Din, chanel at mm (197.500, 55
+.000)
+Warning 352 -- Unconnected pin DD120-32 on sheet:Din, chanel at mm (197.500, 70
+.000)
+Warning 353 -- Unconnected pin DD120-29 on sheet:Din, chanel at mm (197.500, 85
+.000)
+Warning 354 -- Unconnected pin DD120-26 on sheet:Din, chanel at mm (197.500,100
+.000)
+Warning 355 -- Unconnected pin DD120-36 on sheet:Din, chanel at mm (197.500, 50
+.000)
+Warning 356 -- Unconnected pin DD120-20 on sheet:Din, chanel at mm (197.500, 35
+.000)
+Warning 357 -- Unconnected pin DD120-30 on sheet:Din, chanel at mm (197.500, 80
+.000)
+Warning 358 -- Unconnected pin DD120-31 on sheet:Din, chanel at mm (197.500, 75
+.000)
+Warning 359 -- Unconnected pin DD120-33 on sheet:Din, chanel at mm (197.500, 65
+.000)
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   14
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 360 -- Unconnected pin DD120-34 on sheet:Din, chanel at mm (197.500, 60
+.000)
+Warning 361 -- Unconnected pin DD120-25 on sheet:Din, chanel at mm (197.500,105
+.000)
+Warning 362 -- Unconnected pin DD120-27 on sheet:Din, chanel at mm (197.500, 95
+.000)
+Warning 363 -- Unconnected pin DD120-28 on sheet:Din, chanel at mm (197.500, 90
+.000)
+Warning 364 -- Unconnected pin DD115-12 on sheet:Din, chanel at mm (237.500,435
+.000)
+Warning 365 -- Unconnected pin DA137-12 on sheet:Din, chanel at mm (480.000, 97
+.500)
+Warning 366 -- Unconnected pin DA137-10 on sheet:Din, chanel at mm (480.000, 87
+.500)
+Warning 367 -- Unconnected pin DA137-13 on sheet:Din, chanel at mm (480.000,102
+.500)
+Warning 368 -- Unconnected pin DA137-11 on sheet:Din, chanel at mm (480.000, 92
+.500)
+Warning 369 -- Unconnected pin DD105-4 on sheet:Din, chanel at mm (557.500,187.
+500)
+Warning 370 -- Unconnected pin DD2-3 on sheet:Din, chanel at mm (535.000,277.50
+0)
+Warning 371 -- Unconnected pin DD61-35 on sheet:Din, chanel at mm (260.000,200.
+000)
+Warning 372 -- Unconnected pin DD61-36 on sheet:Din, chanel at mm (260.000,195.
+000)
+Warning 373 -- Unconnected pin DD61-20 on sheet:Din, chanel at mm (260.000,180.
+000)
+Warning 374 -- Unconnected pin DD117-35 on sheet:Din, chanel at mm (472.500,367
+.500)
+Warning 375 -- Unconnected pin DD117-36 on sheet:Din, chanel at mm (472.500,362
+.500)
+Warning 376 -- Unconnected pin DD117-20 on sheet:Din, chanel at mm (472.500,347
+.500)
+Warning 377 -- Unconnected pin DA14-9 on sheet:Din, chanel at mm (767.500,457.5
+00)
+Warning 378 -- Unconnected pin DA14-3 on sheet:Din, chanel at mm (767.500,487.5
+00)
+Warning 379 -- Unconnected pin DA14-10 on sheet:Din, chanel at mm (767.500,452.
+500)
+Warning 380 -- Unconnected pin DA14-8 on sheet:Din, chanel at mm (767.500,462.5
+00)
+Warning 381 -- Unconnected pin DA15-3 on sheet:Din, chanel at mm (785.000,397.5
+00)
+Warning 382 -- Unconnected pin DD108-4 on sheet:Ain, PID at mm (600.000, 52.500
+)
+Warning 383 -- Unconnected pin DA21-11 on sheet:Ain, PID at mm (360.000,450.000
+)
+Warning 384 -- Unconnected pin DA79-4 on sheet:Ain, PID at mm (597.500,315.000)
+
+Warning 385 -- Unconnected pin DA71-11 on sheet:Ain, PID at mm (587.500,447.500
+)
+Warning 386 -- Unconnected pin DA173-3 on sheet:Ain, PID at mm (675.000,145.000
+)
+Warning 387 -- Unconnected pin DA173-5 on sheet:Ain, PID at mm (675.000,155.000
+)
+Warning 388 -- Unconnected pin DD67-44 on sheet:Ain, PID at mm (380.000,247.500
+)
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   15
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 389 -- Unconnected pin DD67-45 on sheet:Ain, PID at mm (380.000,252.500
+)
+Warning 390 -- Unconnected pin DD76-44 on sheet:Ain, PID at mm (507.500,247.500
+)
+Warning 391 -- Unconnected pin DD76-45 on sheet:Ain, PID at mm (507.500,252.500
+)
+Warning 392 -- Unconnected pin DD166-4 on sheet:PUSK at mm (445.000,107.500)
+Warning 393 -- Unconnected pin MB1-15 on sheet:PUSK at mm (422.500,167.500)
+Warning 394 -- Unconnected pin MB1-12 on sheet:PUSK at mm (422.500,182.500)
+Warning 395 -- Unconnected pin MB1-13 on sheet:PUSK at mm (422.500,177.500)
+Warning 396 -- Unconnected pin MB1-14 on sheet:PUSK at mm (422.500,172.500)
+Warning 397 -- Unconnected pin MB1-16 on sheet:PUSK at mm (422.500,162.500)
+Warning 398 -- Unconnected pin MB1-7 on sheet:PUSK at mm (422.500,207.500)
+Warning 399 -- Unconnected pin MB1-8 on sheet:PUSK at mm (422.500,202.500)
+Warning 400 -- Unconnected pin MB1-11 on sheet:PUSK at mm (422.500,187.500)
+Warning 401 -- Unconnected pin MB1-2 on sheet:PUSK at mm (422.500,232.500)
+Warning 402 -- Unconnected pin MB1-4 on sheet:PUSK at mm (422.500,222.500)
+Warning 403 -- Unconnected pin DD98-4 on sheet:PUSK at mm (420.000,475.000)
+Warning 404 -- Unconnected pin DD51-9 on sheet:PUSK at mm (737.500,342.500)
+Warning 405 -- Unconnected pin DD51-8 on sheet:PUSK at mm (737.500,337.500)
+Warning 406 -- Unconnected pin DD51-10 on sheet:PUSK at mm (737.500,347.500)
+Warning 407 -- Unconnected pin DA8-1 on sheet:PUSK at mm (382.500,355.000)
+Warning 408 -- Unconnected pin DD113-4 on sheet:PUSK at mm (425.000,512.500)
+Warning 409 -- Unconnected pin DD113-6 on sheet:PUSK at mm (425.000,520.000)
+Warning 410 -- Unconnected pin DA169-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+, 80.000)
+Warning 411 -- Unconnected pin DA166-4 on sheet:GT, DC, FFB, JRN at mm (120.000
+,117.500)
+Warning 412 -- Unconnected pin DA159-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+,167.500)
+Warning 413 -- Unconnected pin DA157-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+,200.000)
+Warning 414 -- Unconnected pin DA162-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+,132.500)
+Warning 415 -- Unconnected pin DA165-4 on sheet:GT, DC, FFB, JRN at mm (120.000
+,100.000)
+Warning 416 -- Unconnected pin DA168-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+, 62.500)
+Warning 417 -- Unconnected pin DA160-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+,185.000)
+Warning 418 -- Unconnected pin DA163-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+,150.000)
+Warning 419 -- Unconnected pin DA158-4 on sheet:GT, DC, FFB, JRN at mm (122.500
+,217.500)
+Warning 420 -- Unconnected pin DA87-14 on sheet:GT, DC, FFB, JRN at mm (335.000
+,200.000)
+Warning 421 -- Unconnected pin DA82-16 on sheet:GT, DC, FFB, JRN at mm (567.500
+,165.000)
+Warning 422 -- Unconnected pin DA82-17 on sheet:GT, DC, FFB, JRN at mm (567.500
+,170.000)
+Warning 423 -- Unconnected pin DA82-19 on sheet:GT, DC, FFB, JRN at mm (567.500
+,180.000)
+Warning 424 -- Unconnected pin DA82-20 on sheet:GT, DC, FFB, JRN at mm (567.500
+,185.000)
+Warning 425 -- Unconnected pin DD77-3 on sheet:GT, DC, FFB, JRN at mm (562.500,
+387.500)
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   16
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 426 -- Unconnected pin DA106-16 on sheet:GT, DC, FFB, JRN at mm (577.50
+0, 72.500)
+Warning 427 -- Unconnected pin DA106-17 on sheet:GT, DC, FFB, JRN at mm (577.50
+0, 77.500)
+Warning 428 -- Unconnected pin DA106-19 on sheet:GT, DC, FFB, JRN at mm (577.50
+0, 87.500)
+Warning 429 -- Unconnected pin DA106-20 on sheet:GT, DC, FFB, JRN at mm (577.50
+0, 92.500)
+Warning 430 -- Unconnected pin DD16-4 on sheet:APV at mm (457.500,490.000)
+Warning 431 -- Unconnected pin DA76-4 on sheet:APV at mm (187.500,200.000)
+Warning 432 -- Unconnected pin DA75-4 on sheet:APV at mm (187.500,210.000)
+Warning 433 -- Unconnected pin DA85-13 on sheet:APV at mm (325.000, 85.000)
+Warning 434 -- Unconnected pin DA85-14 on sheet:APV at mm (325.000, 90.000)
+Warning 435 -- Unconnected pin DA65-13 on sheet:APV at mm (325.000,222.500)
+Warning 436 -- Unconnected pin DA65-14 on sheet:APV at mm (325.000,227.500)
+Warning 437 -- Unconnected pin DA62-13 on sheet:APV at mm (325.000,350.000)
+Warning 438 -- Unconnected pin DA62-14 on sheet:APV at mm (325.000,355.000)
+Warning 439 -- Unconnected pin DA11-15 on sheet:APV at mm (325.000,490.000)
+Warning 440 -- Unconnected pin ATR1-1 on sheet:APV at mm (755.000,457.500)
+Warning 441 -- Unconnected pin DD41-10 on sheet:APV at mm (127.500,487.500)
+Warning 442 -- Unconnected pin DD41-13 on sheet:APV at mm (127.500,502.500)
+Warning 443 -- Unconnected pin DD41-16 on sheet:APV at mm (127.500,517.500)
+Warning 444 -- Unconnected pin DD41-8 on sheet:APV at mm (127.500,477.500)
+Warning 445 -- Unconnected pin DD41-9 on sheet:APV at mm (127.500,482.500)
+Warning 446 -- Unconnected pin DD41-11 on sheet:APV at mm (127.500,492.500)
+Warning 447 -- Unconnected pin DD41-12 on sheet:APV at mm (127.500,497.500)
+Warning 448 -- Unconnected pin DD41-14 on sheet:APV at mm (127.500,507.500)
+Warning 449 -- Unconnected pin DD41-17 on sheet:APV at mm (127.500,522.500)
+Warning 450 -- Unconnected pin DD41-15 on sheet:APV at mm (127.500,512.500)
+Warning 451 -- Unconnected pin DD41-7 on sheet:APV at mm (127.500,472.500)
+Warning 452 -- Unconnected pin DD41-3 on sheet:APV at mm (127.500,452.500)
+Warning 453 -- Unconnected pin DD41-2 on sheet:APV at mm (127.500,447.500)
+Warning 454 -- Unconnected pin DA46-13 on sheet:APV at mm (325.000,415.000)
+Warning 455 -- Unconnected pin DA46-14 on sheet:APV at mm (325.000,420.000)
+Warning 456 -- Unconnected pin DA63-13 on sheet:APV at mm (325.000,285.000)
+Warning 457 -- Unconnected pin DA63-14 on sheet:APV at mm (325.000,290.000)
+Warning 458 -- Unconnected pin DA66-13 on sheet:APV at mm (325.000,157.500)
+Warning 459 -- Unconnected pin DA66-14 on sheet:APV at mm (325.000,162.500)
+Warning 460 -- Unconnected pin DA155-13 on sheet:APV at mm (527.500,412.500)
+Warning 461 -- Unconnected pin DA155-14 on sheet:APV at mm (527.500,417.500)
+Warning 462 -- Unconnected pin DA96-12 on sheet:Cascade, Aout at mm (627.500,48
+7.500)
+Warning 463 -- Unconnected pin MGRP1-1 on sheet:Menu at mm ( 75.000,117.500)
+Warning 464 -- Unconnected pin GRP44-1 on sheet:Menu at mm ( 75.080,132.500)
+Warning 465 -- Unconnected pin GRP48-1 on sheet:Menu at mm ( 75.080,147.500)
+Warning 466 -- Unconnected pin GRP50-1 on sheet:Menu at mm ( 75.080,122.500)
+Warning 467 -- Unconnected pin GRP42-1 on sheet:Menu at mm ( 75.080,142.500)
+Warning 468 -- Unconnected pin GRP43-1 on sheet:Menu at mm ( 75.080,137.500)
+Warning 469 -- Unconnected pin GRP49-1 on sheet:Menu at mm ( 75.080,127.500)
+Warning 470 -- Unconnected pin MGRP12-1 on sheet:Menu at mm ( 75.000,157.500)
+Warning 471 -- Unconnected pin MGRP2-1 on sheet:Menu at mm ( 75.000,152.500)
+Warning 472 -- Unconnected pin DA24-16 on sheet:Ext_brk, evak at mm (220.000, 6
+2.500)
+Warning 473 -- Unconnected pin DA24-17 on sheet:Ext_brk, evak at mm (220.000, 6
+7.500)
+Warning 474 -- Unconnected pin DA24-19 on sheet:Ext_brk, evak at mm (220.000, 7
+7.500)
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   17
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Warning 475 -- Unconnected pin DA24-20 on sheet:Ext_brk, evak at mm (220.000, 8
+2.500)
+Warning 476 -- Unconnected pin DD163-3 on sheet:Ext_brk, evak at mm (180.000,20
+7.500)
+Warning 477 -- Unconnected pin DA73-29 on sheet:Autoventil at mm (440.000,460.0
+00)
+Warning 478 -- Unconnected pin DA73-28 on sheet:Autoventil at mm (440.000,455.0
+00)
+Warning 479 -- Unconnected pin DA73-30 on sheet:Autoventil at mm (440.000,465.0
+00)
+Warning 480 -- Unconnected pin DD139-3 on sheet:AATB, PERIF,Elc at mm (162.500,
+470.000)
+Warning 481 -- Unconnected pin DA188-3 on sheet:PID_AOUT at mm (247.500,367.500
+)
+Warning 482 -- Unconnected pin DA188-5 on sheet:PID_AOUT at mm (247.500,377.500
+)
+Warning 483 -- Unconnected pin DA191-16 on sheet:PID_AOUT at mm (362.500,365.00
+0)
+
+153 warning(s) detected.
+0 error(s) detected.
+
+UNCONNECTED WIRES:
+
+Error 255 -- Unconnected wire end on sheet:DRV at mm (490.000,292.500)
+Error 256 -- Unconnected wire end on sheet:DRV at mm (490.000,302.500)
+Error 257 -- Unconnected wire end on sheet:DRV at mm (490.000,332.500)
+Error 258 -- Unconnected wire end on sheet:DRV at mm (490.000,357.500)
+Error 259 -- Unconnected wire end on sheet:DRV at mm (752.500,380.000)
+Error 260 -- Unconnected wire end on sheet:DRV at mm (752.500,385.000)
+Error 261 -- Unconnected wire end on sheet:DRV at mm (752.500,395.000)
+Error 262 -- Unconnected wire end on sheet:DRV at mm (752.500,390.000)
+Error 263 -- Unconnected wire end on sheet:DRV at mm (747.500,410.000)
+Error 264 -- Unconnected wire end on sheet:DRV at mm (747.500,415.000)
+Error 265 -- Unconnected wire end on sheet:Ain, PID at mm (377.500,302.500)
+Error 266 -- Unconnected wire end on sheet:Ain, PID at mm (377.500,307.500)
+Error 267 -- Unconnected wire end on sheet:Ain, PID at mm (377.500,340.000)
+Error 268 -- Unconnected wire end on sheet:Ain, PID at mm (377.500,345.000)
+Error 269 -- Unconnected wire end on sheet:Ain, PID at mm (377.500,377.500)
+Error 270 -- Unconnected wire end on sheet:Ain, PID at mm (377.500,382.500)
+Error 271 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,302.500)
+Error 272 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,307.500)
+Error 273 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,322.500)
+Error 274 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,340.000)
+Error 275 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,345.000)
+Error 276 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,360.000)
+Error 277 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,372.500)
+Error 278 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,377.500)
+Error 279 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,382.500)
+Error 280 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,397.500)
+Error 281 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,297.500)
+Error 282 -- Unconnected wire end on sheet:Ain, PID at mm (430.000,335.000)
+Error 283 -- Unconnected wire end on sheet:APV at mm (332.500,480.000)
+Error 284 -- Unconnected wire end on sheet:Cascade, Aout at mm (150.000,317.500
+)
+Error 285 -- Unconnected wire end on sheet:Menu at mm (120.000,520.000)
+Error 286 -- Unconnected wire end on sheet:Menu at mm (745.000,432.500)
+Error 287 -- Unconnected wire end on sheet:Menu at mm (745.000,437.500)
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   18
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+Error 288 -- Unconnected wire end on sheet:Menu at mm (745.000,442.500)
+Error 289 -- Unconnected wire end on sheet:Menu at mm (745.000,447.500)
+Error 290 -- Unconnected wire end on sheet:Menu at mm (745.000,452.500)
+Error 291 -- Unconnected wire end on sheet:Menu at mm (745.000,462.500)
+Error 292 -- Unconnected wire end on sheet:Menu at mm (745.000,467.500)
+Error 293 -- Unconnected wire end on sheet:Menu at mm (745.000,477.500)
+Error 294 -- Unconnected wire end on sheet:Menu at mm (745.000,482.500)
+Error 295 -- Unconnected wire end on sheet:Menu at mm (745.000,492.500)
+Error 296 -- Unconnected wire end on sheet:Menu at mm (745.000,497.500)
+Error 297 -- Unconnected wire end on sheet:Menu at mm (745.000,507.500)
+Error 298 -- Unconnected wire end on sheet:Menu at mm (745.000,457.500)
+Error 299 -- Unconnected wire end on sheet:Menu at mm (745.000,472.500)
+Error 300 -- Unconnected wire end on sheet:Menu at mm (745.000,487.500)
+Error 301 -- Unconnected wire end on sheet:Menu at mm (745.000,502.500)
+Error 302 -- Unconnected wire end on sheet:Menu at mm (242.500,322.500)
+Error 303 -- Unconnected wire end on sheet:Menu at mm (332.500,432.500)
+Error 304 -- Unconnected wire end on sheet:Menu at mm (332.500,437.500)
+Error 305 -- Unconnected wire end on sheet:Menu at mm (332.500,447.500)
+Error 306 -- Unconnected wire end on sheet:Menu at mm (332.500,452.500)
+Error 307 -- Unconnected wire end on sheet:Menu at mm (332.500,462.500)
+Error 308 -- Unconnected wire end on sheet:Menu at mm (332.500,467.500)
+Error 309 -- Unconnected wire end on sheet:Menu at mm (332.500,477.500)
+Error 310 -- Unconnected wire end on sheet:Menu at mm (332.500,482.500)
+Error 311 -- Unconnected wire end on sheet:Menu at mm (332.500,492.500)
+Error 312 -- Unconnected wire end on sheet:Menu at mm (332.500,517.500)
+Error 313 -- Unconnected wire end on sheet:Menu at mm (332.500,512.500)
+Error 314 -- Unconnected wire end on sheet:Menu at mm (332.500,522.500)
+Error 315 -- Unconnected wire end on sheet:Menu at mm (332.500,527.500)
+Error 316 -- Unconnected wire end on sheet:Menu at mm (665.000,432.500)
+Error 317 -- Unconnected wire end on sheet:Menu at mm (665.000,437.500)
+Error 318 -- Unconnected wire end on sheet:Menu at mm (665.000,442.500)
+Error 319 -- Unconnected wire end on sheet:Menu at mm (665.000,447.500)
+Error 320 -- Unconnected wire end on sheet:Menu at mm (665.000,452.500)
+Error 321 -- Unconnected wire end on sheet:Menu at mm (665.000,462.500)
+Error 322 -- Unconnected wire end on sheet:Menu at mm (665.000,467.500)
+Error 323 -- Unconnected wire end on sheet:Menu at mm (665.000,477.500)
+Error 324 -- Unconnected wire end on sheet:Menu at mm (665.000,482.500)
+Error 325 -- Unconnected wire end on sheet:Menu at mm (665.000,492.500)
+Error 326 -- Unconnected wire end on sheet:Menu at mm (807.500,492.500)
+Error 327 -- Unconnected wire end on sheet:Menu at mm (807.500,497.500)
+Error 328 -- Unconnected wire end on sheet:Menu at mm (807.500,507.500)
+Error 329 -- Unconnected wire end on sheet:Menu at mm (332.500,457.500)
+Error 330 -- Unconnected wire end on sheet:Menu at mm (332.500,472.500)
+Error 331 -- Unconnected wire end on sheet:Menu at mm (332.500,487.500)
+Error 332 -- Unconnected wire end on sheet:Menu at mm (332.500,502.500)
+Error 333 -- Unconnected wire end on sheet:Menu at mm (665.000,457.500)
+Error 334 -- Unconnected wire end on sheet:Menu at mm (665.000,472.500)
+Error 335 -- Unconnected wire end on sheet:Menu at mm (665.000,487.500)
+Error 336 -- Unconnected wire end on sheet:Menu at mm (665.000,502.500)
+Error 337 -- Unconnected wire end on sheet:Menu at mm (807.500,487.500)
+Error 338 -- Unconnected wire end on sheet:Menu at mm (807.500,502.500)
+Error 339 -- Unconnected wire end on sheet:AATB, PERIF,Elc at mm (275.000,460.0
+00)
+Error 340 -- Unconnected wire end on sheet:AATB, PERIF,Elc at mm (275.000,475.0
+00)
+Error 341 -- Unconnected wire end on sheet:EXT2 at mm (285.000,392.500)
+Error 342 -- Unconnected wire end on sheet:EXT2 at mm (285.000,412.500)
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   19
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+
+0 warning(s) detected.
+88 error(s) detected.
+
+BUS/NET RULES:
+
+
+0 warning(s) detected.
+0 error(s) detected.
+
+COMPONENT RULES:
+
+Warning 484 -- Two symbols located on sheet:Din, chanel at mm (582.500,435.000)
+
+Warning 485 -- Two symbols located on sheet:Ain, PID at mm (682.500,355.000)
+Warning 486 -- Two symbols located on sheet:Ain, PID at mm (682.500,390.000)
+
+3 warning(s) detected.
+0 error(s) detected.
+
+NET CONNECTIVITY RULES:
+
+
+0 warning(s) detected.
+0 error(s) detected.
+
+HIERARCHY RULES:
+
+
+Hierarchy is simple.
+Hierarchy is resolved.
+
+0 warning(s) detected.
+0 error(s) detected.
+
+ERC Summary:
+------------
+
+Single Node:
+	Errors:         125
+	Warnings:       0
+	Ignored Errors: 0
+No Node:
+	Errors:         0
+	Warnings:       0
+	Ignored Errors: 0
+Electrical:
+	Errors:         129
+	Warnings:       330
+	Ignored Errors: 0
+Unconnected Pin:
+	Errors:         0
+	Warnings:       153
+	Ignored Errors: 0
+Unconnected Wire:
+	Errors:         88
+	Warnings:       0
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   20
+
+P-CAD Electrical Rules Check Report
+
+======================================================================
+
+	Ignored Errors: 0
+Bus/Net:
+	Errors:         0
+	Warnings:       0
+	Ignored Errors: 0
+Component:
+	Errors:         0
+	Warnings:       3
+	Ignored Errors: 0
+Net Connectivity:
+	Errors:         0
+	Warnings:       0
+	Ignored Errors: 0
+Hierarchy:
+	Errors:         0
+	Warnings:       0
+	Ignored Errors: 0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------
+
+24-Apr-14  08:37                                            Page   21
+

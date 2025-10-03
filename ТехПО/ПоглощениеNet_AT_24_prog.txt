@@ -1,0 +1,7 @@
+net: 1 поглотила net: NET00755
+net: 2 поглотила net: NET00797
+net: 3 поглотила net: NET00798
+net: 4 поглотила net: NET00799
+net: 5 поглотила net: NET00849
+net: 8 поглотила net: NET00867
+net: 9 поглотила net: NET00870
